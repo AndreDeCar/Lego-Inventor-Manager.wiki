@@ -4,6 +4,12 @@ André :
 
 Edis :
 
+- Franchement, ce projet m’a super appris ! Avec Laravel, j’ai compris comment fonctionnent les routes, les contrôleurs et les vues. Mais le plus important, c’était de voir comment gérer un projet, planifier les trucs étape par étape et comprendre comment nos choix affectent toute l’équipe. Le chef de projet nous a vraiment guidés et ça m’a appris à prioriser ce qui est important.
+
 Mateo :
 
+- Pour moi, c’était ma première vraie expérience sur un projet web. J’ai appris à organiser une appli avec Laravel et à débugger quand ça plante. Mais j’ai aussi découvert que travailler en équipe, suivre les décisions du chef de projet et bien noter ce qu’on fait, c’est super important. Maintenant je comprends mieux pourquoi on choisit certaines technologies et pas d’autres, et pourquoi il faut réfléchir avant de faire n’importe quoi.
+
 Léonard :
+
+- Ce projet m’a appris pas mal de trucs techniques et aussi comment bosser avec des gens. Laravel c’est cool, j’ai fait des routes, des contrôleurs, des vues… mais j’ai surtout compris l’importance de bien communiquer et de s’adapter si le client ou le chef change d’avis. Voir comment se prennent les décisions et comment on avance étape par étape, ça m’a donné confiance pour faire des projets plus seuls ou avec des potes plus tard.
