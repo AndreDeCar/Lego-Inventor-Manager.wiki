@@ -1,6 +1,7 @@
 André :
 
-- 
+- Au début, j’étais assez stressé parce que c’était la première fois que je guidais concrètement une équipe sur un projet. Mais ça a été vraiment cool ! Même si certains manquaient d’expérience, ça m’a permis de revoir certaines bases et de réfléchir correctement à la manière de construire un projet qui peut évoluer dans le temps.
+J’ai passé beaucoup de temps à coacher mes collègues, à leur proposer des solutions concrètes pour leur montrer ce qui n’allait pas et pourquoi. J’ai aussi corrigé pas mal de choses pour que le client ou le chef de projet soit satisfait du travail rendu.
 
 Edis :
 
